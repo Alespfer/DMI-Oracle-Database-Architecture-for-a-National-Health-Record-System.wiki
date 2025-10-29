@@ -2,7 +2,7 @@
   <a href="./Database-Design-and-Modeling">English</a> | <a href="./Conception-et-Modélisation-de-la-Base-de-Données">Français</a> | <b>Español</b>
 </div>
 
-# Diseño y Modelado de la Base de Datos
+# Diseño y modelado de la base de datos
 
 Esta página detalla el proceso de diseño completo que llevó a la estructura final de la base de datos del proyecto DMI, desde el modelo conceptual abstracto hasta la implementación física.
 
