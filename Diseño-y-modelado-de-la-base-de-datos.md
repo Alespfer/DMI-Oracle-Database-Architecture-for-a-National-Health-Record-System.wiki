@@ -1,5 +1,5 @@
 <div align="right">
-  <a href="./Database-Design-and-Modeling">English</a> | <a href="./Conception-et-Modélisation-de-la-Base-de-Données">Français</a> | <b>Español</b>
+  <a href="./Database-Design-and-Modeling">English</a> | <a href="./Conception-et-modélisation-de-la-base-de-données">Français</a> | <b>Español</b>
 </div>
 
 # Diseño y modelado de la base de datos
@@ -8,7 +8,7 @@ Esta página detalla el proceso de diseño completo que llevó a la estructura f
 
 ---
 
-## 1. Etapa Conceptual: El Modelo Conceptual de Datos (MCD)
+## 1. Etapa conceptual: el modelo conceptual de datos (MCD)
 
 La fase inicial consistió en analizar los requisitos de negocio para crear un **Modelo Conceptual de Datos (MCD)** según el método Merise. Este modelo se centra en la semántica funcional, identificando las entidades principales, sus relaciones y sus cardinalidades, independientemente de cualquier restricción técnica.
 
@@ -18,7 +18,7 @@ La fase inicial consistió en analizar los requisitos de negocio para crear un *
 
 ---
 
-## 2. Etapa Lógica: El Modelo Lógico de Datos (MLD)
+## 2. Etapa lógica: el modelo lógico de datos (MLD)
 
 El MCD se tradujo luego a un **Modelo Lógico de Datos (MLD)** relacional. Este paso formaliza la estructura de las futuras tablas, define las claves primarias y transforma las relaciones en claves foráneas, en particular creando tablas de unión para las relaciones de muchos a muchos.
 
@@ -90,7 +90,7 @@ A continuación se presenta el MLD textual que sirvió como plano para la creaci
 
 ---
 
-## 3. Etapa Física: El Modelo Físico de Datos (MFD)
+## 3. Etapa física: el modelo físico de datos (MFD)
 
 Finalmente, el MLD se implementa físicamente en el SGBD Oracle. Este paso da lugar al **Modelo Físico de Datos (MFD)**, que es la representación concreta y técnica del esquema.
 
@@ -103,7 +103,7 @@ Esta traducción no es una simple copia; implica decisiones de diseño específi
 
 El conjunto de estas reglas está codificado en el script **`create_table.sql`**, que es el verdadero plano de construcción de la base de datos.
 
-### Ejemplo de Traducción MLD a SQL
+### Ejemplo de traducción MLD a SQL
 
 Para ilustrar concretamente el paso del MLD a la implementación SQL, a continuación se muestra cómo se crea y se restringe la entidad `PATIENT` en el script `create_table.sql`. Se puede observar la elección de tipos, la vinculación a la secuencia y la adición de restricciones de unicidad, clave foránea y validación.
 
