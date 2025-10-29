@@ -13,10 +13,10 @@ The primary documentation is available in three languages. Please select the pag
 *   ### 🇬🇧 [Database Design and Modeling](./Database-Design-and-Modeling)
     *A detailed analysis of the design process, from the conceptual (CDM) to the physical implementation model (PDM).*
 
-*   ### 🇫🇷 [Conception et Modélisation de la Base de Données](./Schéma-de-Données-Détaillé)
+*   ### 🇫🇷 [Conception et modélisation de la base de données](./Conception-et-modélisation-de-la-base-de-donnees)
     *Analyse détaillée du processus de conception, du Modèle Conceptuel (MCD) Merise au Modèle Physique (MPD) implémenté.*
 
-*   ### 🇪🇸 [Diseño y Modelado de la Base de Datos](./Esquema-de-Datos-Detallado)
+*   ### 🇪🇸 [Diseño y modelado de la base de datos](./Diseño-y-modelado-de-la-base-de-datos)
     *Análisis detallado del proceso de diseño, desde el Modelo Conceptual de Datos (MCD) hasta el Modelo Físico (MFD).*
 
 ---
