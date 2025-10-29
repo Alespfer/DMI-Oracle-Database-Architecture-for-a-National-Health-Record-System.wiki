@@ -24,7 +24,8 @@ The CDM was then translated into a relational **Logical Data Model (LDM)**. This
 
 Here is the textual LDM that served as the blueprint for creating the tables. **Note: Table and attribute names are in French, matching the source code.**
 
-### I. Référentiels Généraux et Types Indépendants
+
+### I. General Referentials and Independent Types
 
 1.  `ADRESSE`(<u>id_adresse</u>, rue, code_postal, ville)
 2.  `TYPE_PRO`(<u>id_type_pro</u>, libelle)
@@ -42,13 +43,13 @@ Here is the textual LDM that served as the blueprint for creating the tables. **
 14. `TYPE_REPRESENTANT`(<u>id_type_representant</u>, libelle)
 15. `TYPE_ANESTHESIE`(<u>id_type_anesthesie</u>, libelle)
 
-### II. Structures Organisationnelles (Établissements, Services)
+### II. Organizational Structures (Institutions, Services)
 
 16. `ETABLISSEMENT`(<u>id_etablissement</u>, nom)
 17. `ADRESSE_ETAB`(<u>id_adresse_etab</u>, rue, code_postal, ville, #id_etablissement)
 18. `SERVICE`(<u>id_service</u>, libelle, #id_etablissement, #id_responsable)
 
-### III. Acteurs (Professionnels, Patients, Représentants)
+### III. Actors (Professionals, Patients, Representatives)
 
 19. `PROFESSIONNEL`(<u>id_professionnel</u>, nom, prenom, numero_rpps, #id_type_pro, #id_service)
 20. `PROFESSIONNEL_SPECIALITE`(<u>#id_professionnel, #id_specialite</u>)
@@ -56,7 +57,7 @@ Here is the textual LDM that served as the blueprint for creating the tables. **
 22. `REPRESENTANT_LEGAL`(<u>id_representant</u>, nom, prenom, telephone, date_debut_mandat, date_fin_mandat, reference_document, commentaires, #id_adresse, #id_type_representant)
 23. `EST_REPRESENTE_PAR`(<u>#id_patient, #id_representant</u>)
 
-### IV. Informations Patient Stables ou Générales
+### IV. General & Stable Patient Information
 
 24. `TIERS_PAYEUR`(<u>id_tiers_payeur</u>, type, nom, code)
 25. `PATIENT_TIERS_PAYEUR`(<u>#id_tiers_payeur, #id_patient</u>, num_contrat, niveau_couverture, date_fin_validite)
@@ -67,7 +68,7 @@ Here is the textual LDM that served as the blueprint for creating the tables. **
 30. `VACCINATION`(<u>id_vaccination</u>, nom_vaccin, date_injection, #id_patient)
 31. `MESURE_CORPORALE`(<u>id_mesure</u>, date_mesure, poids, taille, ta_systolique, ta_diastolique, glycémie, #id_patient)
 
-### V. Événements Cliniques Ponctuels ou Transverses
+### V. Point-in-Time & Cross-Sectional Clinical Events
 
 32. `PRESCRIPTION`(<u>id_prescription</u>, date_prescription, #id_patient, #id_prescripteur, #id_hospitalisation)
 33. `LIGNE_PRESCRIPTION_MEDICAMENT`(<u>id_ligne_medicament</u>, quantite, posologie, duree_traitement_jours, nombre_renouvellements, #id_prescription, #id_medicament)
@@ -82,12 +83,11 @@ Here is the textual LDM that served as the blueprint for creating the tables. **
 42. `RECOMMANDATION`(<u>id_recommandation</u>, date_envoi, contenu, #id_patient, #id_professionnel_emetteur, #id_professionnel_destinataire)
 43. `OPPOSITION_ACCES`(<u>id_opposition_acces</u>, type_donnee, date_opposition, motif, #id_patient, #id_professionnel)
 
-### VI. Événements Spécifiques à l'Hospitalisation
+### VI. Hospitalization-Specific Events
 
 44. `HOSPITALISATION`(<u>id_hospitalisation</u>, num_dossier, date_debut, date_fin, motif, lettre_admission_contenu, conclusion_evaluation_initiale, compte_rendu_sortie, destination_sortie, fiche_liaison_infirmiere, #id_patient, #id_service, #id_type_sortie)
 45. `TRANSFUSION`(<u>id_transfusion</u>, groupe_sanguin_produit, date_transfusion, #id_hospitalisation, #id_produit_sanguin, #id_patient)
 46. `NOTE_SOIN_INF`(<u>id_note_soin</u>, date_soin, description, #id_patient, #id_professionnel, #id_hospitalisation)
-
 
 ---
 
