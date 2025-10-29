@@ -1,5 +1,5 @@
 <div align="right">
-  <b>English</b> | <a href="./Conception-et-Modélisation-de-la-Base-de-Données">Français</a> | <a href="./Diseño-y-Modelado-de-la-Base-de-Datos">Español</a>
+  <b>English</b> | <a href="./Conception-et-Modélisation-de-la-Base-de-Données">Français</a> | <a href="./Diseño-y-modelado-de-la-base-de-datos">Español</a>
 </div>
 
 # Database Design and Modeling
