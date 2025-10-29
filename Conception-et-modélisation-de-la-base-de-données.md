@@ -3,13 +3,13 @@
 </div>
 
 
-# Conception et Modélisation de la Base de Données
+# Conception et modélisation de la base de données
 
 Cette page détaille la démarche de conception qui a mené à la structure finale de la base de données du projet DMI, du modèle conceptuel abstrait à l'implémentation physique.
 
 ---
 
-## 1. Étape Conceptuelle : Le Modèle Conceptuel de Données (MCD)
+## 1. Étape conceptuelle : le modèle conceptuel de données (MCD)
 
 La phase initiale a consisté à analyser les besoins métier pour élaborer un MCD selon la méthode Merise. Ce modèle se concentre sur la sémantique fonctionnelle, en identifiant les entités, leurs relations et leurs cardinalités, indépendamment de toute contrainte technique.
 
@@ -21,7 +21,7 @@ La phase initiale a consisté à analyser les besoins métier pour élaborer un 
 
 ---
 
-## 2. Étape Logique : Le Modèle Logique de Données (MLD)
+## 2. Étape logique : le modèle logique de données (MLD)
 
 Le MCD a ensuite été traduit en un Modèle Logique de Données (MLD) relationnel. Cette étape formalise la structure des futures tables, définit les clés primaires et transforme les relations en clés étrangères, notamment en créant des tables de jonction pour les relations plusieurs-à-plusieurs.
 
@@ -94,7 +94,7 @@ Voici le MLD textuel qui a servi de plan pour la création des tables :
 
 ---
 
-## 3. Étape Physique : Le Modèle Physique de Données (MPD)
+## 3. Étape physique : le modèle physique de données (MPD)
 
 Enfin, le MLD est implémenté physiquement dans le SGBD Oracle. Cette étape donne naissance au **Modèle Physique de Données (MPD)**, qui est la représentation concrète et technique du schéma.
 
@@ -107,7 +107,7 @@ Cette traduction n'est pas une simple copie ; elle implique des choix de concept
 
 L'ensemble de ces règles est codifié dans le script **`create_table.sql`**, qui est le véritable plan de construction de la base.
 
-### Exemple de Traduction MLD vers SQL
+### Exemple de traduction MLD vers SQL
 
 Pour illustrer concrètement le passage du MLD à l'implémentation SQL, voici comment l'entité `PATIENT` est créée et contrainte dans le script `create_table.sql`. On y retrouve le choix des types, la liaison à la séquence, et l'ajout des contraintes d'unicité, de clé étrangère et de validation.
 
