@@ -1,5 +1,5 @@
 <div align="right">
-  <a href="./Database-Design-and-Modeling">English</a> | <b>Français</b> | <a href="./Diseño-y-Modelado-de-la-Base-de-Datos">Español</a>
+  <a href="./Database-Design-and-Modeling">English</a> | <b>Français</b> | <a href="./Diseño-y-modelado-de-la-base-de-datos">Español</a>
 </div>
 
 
