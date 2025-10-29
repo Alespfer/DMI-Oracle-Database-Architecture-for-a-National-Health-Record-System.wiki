@@ -1,3 +1,8 @@
+<div align="right">
+  <a href="./Detailed-Database-Schema">English</a> | <b>Français</b> | <a href="./Esquema-de-Datos-Detallado"</b>
+</div>
+
+
 # Conception et Modélisation de la Base de Données
 
 Cette page détaille la démarche de conception qui a mené à la structure finale de la base de données du projet DMI, du modèle conceptuel abstrait à l'implémentation physique.
